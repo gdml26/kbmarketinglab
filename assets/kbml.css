@@ -1,0 +1,56 @@
+/* Kitchen & Bath Marketing Lab (KBML) Brand Foundation 1 tokens.
+   Sister brand to GDML BF2 and HWML: same architecture (6 colors, 2 fonts, bolt wordmark, one accent per view),
+   different temperature. GDML = crimson on black, athletic. HWML = jade on white, clinical.
+   KBML = navy and brass on linen, the finish of a designer kitchen.
+   PALETTE LOCKED by Andy 12/4/26: option A, Navy and Brass. */
+
+@font-face { font-family: "Fraunces"; src: url("fonts/Fraunces-400.ttf") format("truetype"); font-weight: 400; font-display: block; }
+@font-face { font-family: "Fraunces"; src: url("fonts/Fraunces-600.ttf") format("truetype"); font-weight: 600; font-display: block; }
+@font-face { font-family: "Fraunces"; src: url("fonts/Fraunces-700.ttf") format("truetype"); font-weight: 700; font-display: block; }
+@font-face { font-family: "DM Sans"; src: url("fonts/DMSans-400.ttf") format("truetype"); font-weight: 400; font-display: block; }
+@font-face { font-family: "DM Sans"; src: url("fonts/DMSans-500.ttf") format("truetype"); font-weight: 500; font-display: block; }
+@font-face { font-family: "DM Sans"; src: url("fonts/DMSans-700.ttf") format("truetype"); font-weight: 700; font-display: block; }
+
+:root {
+  /* the six brand colors */
+  --navy: #1F2D45;      /* signature: the one accent per view (cabinet navy) */
+  --black: #121212;     /* ink */
+  --white: #FFFFFF;
+  --linen: #F2EDE5;     /* warm light neutral, the page wash */
+  --stone: #A39C90;     /* warm mid grey */
+  --brass: #B48A4E;     /* highlight only: the hardware */
+  /* working shades (never shown as brand swatches) */
+  --navy-deep: #152033;
+  --paper: #FAF8F4;
+  --ink-2: #3A3732;
+  --hair: #D9D2C6;
+
+  --display: "Fraunces", Georgia, "Times New Roman", serif;
+  --body: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: var(--body); color: var(--black); background: var(--white); }
+
+/* Display type: Fraunces semibold, set in capitals for marks and kickers, Title Case for headlines. */
+.d { font-family: var(--display); font-weight: 600; letter-spacing: -0.005em; line-height: 1.02; }
+.dc { font-family: var(--display); font-weight: 600; text-transform: uppercase; letter-spacing: .02em; line-height: .95; }
+
+/* ---------- Wordmark components (HTML so the real fonts render) ---------- */
+.wm { display: inline-flex; flex-direction: column; align-items: stretch; color: currentColor; }
+.wm .top { font-family: var(--display); font-weight: 600; text-transform: uppercase; line-height: .9;
+  letter-spacing: .03em; white-space: nowrap; display: flex; align-items: center; gap: .26em; }
+.wm .bot { display: flex; align-items: center; gap: .6em; margin-top: .36em; }
+.wm .bot .rule { flex: 1; height: .06em; background: currentColor; }
+.wm .bot span { font-family: var(--body); font-weight: 500; text-transform: uppercase;
+  letter-spacing: .5em; margin-right: -.5em; font-size: .34em; white-space: nowrap; }
+.wm.v2 .bot span { font-weight: 700; letter-spacing: .6em; }
+.wm.v2 .bot { justify-content: center; }
+.wm .top svg.bolt { height: 1.0em; width: auto; display: inline-block; vertical-align: -.2em; margin: 0 .02em; }
+
+.stack { display: inline-flex; flex-direction: column; font-family: var(--display); font-weight: 600;
+  text-transform: uppercase; line-height: .92; letter-spacing: .03em; }
+.stack .srow { display: flex; align-items: center; gap: .18em; }
+.stack svg.bolt { height: .92em; width: auto; }
+.stack .sub { font-family: var(--body); font-weight: 500; letter-spacing: .34em; font-size: .27em; margin-top: .6em; }
